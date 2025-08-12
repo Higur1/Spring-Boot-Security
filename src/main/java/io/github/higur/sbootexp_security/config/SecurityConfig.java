@@ -24,9 +24,4 @@ public class SecurityConfig {
                 .formLogin(Customizer.withDefaults())
                 .build();
     }
-
-    @Bean
-    public UserDetailsService userDetailsService(){
-        return InMemoryUserDetailsManager();
-    }
 }
